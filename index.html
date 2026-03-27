@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hicham Zihri — AI Automation Specialist</title>
+    <meta name="description" content="AI Automation Specialist — Chatbots, Workflows & Integration. Trilingual: Arabic, French, English.">
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --surface: #141414;
+            --border: #222;
+            --text: #e8e8e8;
+            --muted: #888;
+            --accent: #3b82f6;
+            --accent-dim: #1e3a5f;
+            --green: #22c55e;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+        /* Hero */
+        .hero {
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .hero .tagline {
+            font-size: 1.15rem;
+            color: var(--accent);
+            margin-bottom: 16px;
+        }
+        .hero .languages {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 24px;
+        }
+        .hero .bio {
+            font-size: 1rem;
+            color: var(--muted);
+            max-width: 600px;
+            margin: 0 auto 32px;
+            line-height: 1.7;
+        }
+        .cta-row {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+        }
+        .btn-primary:hover { background: #2563eb; }
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--text);
+            background: transparent;
+        }
+        .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+        /* Section */
+        section { padding: 48px 0; }
+        section h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 32px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .skill-tag {
+            background: var(--accent-dim);
+            color: var(--accent);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Projects */
+        .project {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+            transition: border-color 0.2s;
+        }
+        .project:hover { border-color: var(--accent); }
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+        .project h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+        .project-badge {
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .badge-live { background: rgba(34,197,94,0.15); color: var(--green); }
+        .badge-prod { background: rgba(59,130,246,0.15); color: var(--accent); }
+        .project p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+            line-height: 1.7;
+        }
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .project-tech span {
+            background: var(--bg);
+            color: var(--muted);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+        }
+
+        /* What I Deliver */
+        .deliver-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+        .deliver-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .deliver-item .icon {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+        .deliver-item h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .deliver-item p {
+            font-size: 0.85rem;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        /* Contact */
+        .contact-section {
+            text-align: center;
+            padding: 60px 0 80px;
+        }
+        .contact-section p {
+            color: var(--muted);
+            margin-bottom: 24px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 24px 0;
+            color: var(--muted);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 600px) {
+            .hero { padding: 48px 0 36px; }
+            .hero h1 { font-size: 1.6rem; }
+            .project { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Hicham Zihri</h1>
+        <div class="tagline">AI Automation Specialist</div>
+        <div class="languages">🌍 Arabic · French · English</div>
+        <p class="bio">
+            I build AI-powered automation solutions that save businesses time and money.
+            Real systems in production — not prototypes. Based in Quebec, Canada.
+        </p>
+        <div class="cta-row">
+            <a href="https://www.upwork.com/freelancers/hichamzihri" class="btn btn-primary">Hire Me on Upwork</a>
+            <a href="mailto:hicham.zihri@gmail.com" class="btn btn-outline">Get in Touch</a>
+        </div>
+    </div>
+
+    <!-- What I Deliver -->
+    <section>
+        <h2>What I Deliver</h2>
+        <div class="deliver-grid">
+            <div class="deliver-item">
+                <div class="icon">🤖</div>
+                <h4>AI Chatbots</h4>
+                <p>WhatsApp, Telegram, and web chatbots that handle customer inquiries 24/7</p>
+            </div>
+            <div class="deliver-item">
+                <div class="icon">⚡</div>
+                <h4>Workflow Automation</h4>
+                <p>n8n, Python, and API integrations that eliminate repetitive tasks</p>
+            </div>
+            <div class="deliver-item">
+                <div class="icon">🧠</div>
+                <h4>Custom AI Assistants</h4>
+                <p>RAG-powered assistants with domain-specific knowledge for your business</p>
+            </div>
+            <div class="deliver-item">
+                <div class="icon">📊</div>
+                <h4>Data & Monitoring</h4>
+                <p>Dashboards, analytics, and automated reporting with Django & PostgreSQL</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>Skills & Technologies</h2>
+        <div class="skills-grid">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">ChatGPT API</span>
+            <span class="skill-tag">AI Chatbots</span>
+            <span class="skill-tag">RAG</span>
+            <span class="skill-tag">n8n</span>
+            <span class="skill-tag">WhatsApp API</span>
+            <span class="skill-tag">Deepgram</span>
+            <span class="skill-tag">Computer Vision</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">API Integration</span>
+            <span class="skill-tag">Google Cloud</span>
+            <span class="skill-tag">Azure</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Linux Admin</span>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2>Featured Projects</h2>
+
+        <div class="project">
+            <div class="project-header">
+                <h3>🚕 Soussou — AI WhatsApp Booking Assistant</h3>
+                <span class="project-badge badge-live">LIVE</span>
+            </div>
+            <p>
+                AI-powered WhatsApp chatbot for a taxi service in Morocco. Handles customer inquiries
+                in French, English, and Arabic with instant price quotes across 15+ cities. GPT-4o powered
+                with smart city matching, step-by-step conversational booking flow, and automated email
+                notifications. Integrated with Django backend and Meta WhatsApp Business API.
+            </p>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>GPT-4o</span>
+                <span>WhatsApp API</span>
+                <span>Django</span>
+                <span>Meta Business</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-header">
+                <h3>🎧 ATLAS — AI Call Transcription & Knowledge Assistant</h3>
+                <span class="project-badge badge-prod">PRODUCTION</span>
+            </div>
+            <p>
+                Real-time AI assistant for a tech support team handling 10,000+ calls/month.
+                Pipeline: 3CX phone system → Google Cloud Storage → Deepgram Nova-3 speech-to-text
+                (French-Canadian, 9.7% WER) → vector knowledge base → LLM for real-time guidance.
+                Cost-efficient architecture: ~$1/month storage, ~$0.34/day transcription.
+            </p>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>Deepgram</span>
+                <span>Google Cloud</span>
+                <span>Azure</span>
+                <span>PostgreSQL</span>
+                <span>RAG</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-header">
+                <h3>👁️ CribShield — Smart Surveillance with Computer Vision</h3>
+                <span class="project-badge badge-prod">PRODUCTION</span>
+            </div>
+            <p>
+                Real-time entrance monitoring using YOLOv8 object detection and ByteTrack
+                multi-object tracking. Processes RTSP camera feeds with 5-frame confirmation to
+                eliminate false positives. Features: motion-gated detection, geometry filtering,
+                exclusion zones, and Telegram bot for alerts and controls. Runs on NVIDIA GPU.
+            </p>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>YOLOv8</span>
+                <span>OpenCV</span>
+                <span>CUDA</span>
+                <span>Telegram API</span>
+                <span>ByteTrack</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Sets Me Apart -->
+    <section>
+        <h2>Why Work With Me</h2>
+        <div class="deliver-grid">
+            <div class="deliver-item">
+                <div class="icon">🚀</div>
+                <h4>Real Deployments</h4>
+                <p>Every project above is live in production — not a tutorial or demo</p>
+            </div>
+            <div class="deliver-item">
+                <div class="icon">🌍</div>
+                <h4>Trilingual</h4>
+                <p>Arabic, French, English — serving clients across North America, Europe, and MENA</p>
+            </div>
+            <div class="deliver-item">
+                <div class="icon">🔧</div>
+                <h4>7+ Years Technical</h4>
+                <p>Systems administration, networking, and business operations — not just code</p>
+            </div>
+            <div class="deliver-item">
+                <div class="icon">🤝</div>
+                <h4>Clear Communication</h4>
+                <p>Careful scoping upfront, regular updates, no surprises</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <div class="contact-section">
+        <h2>Let's Talk About What You Need Automated</h2>
+        <p>Available evenings and weekends (EST timezone). I respond within 24 hours.</p>
+        <div class="cta-row">
+            <a href="https://www.upwork.com/freelancers/hichamzihri" class="btn btn-primary">Hire Me on Upwork</a>
+            <a href="mailto:hicham.zihri@gmail.com" class="btn btn-outline">Email Me</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        © 2026 Hicham Zihri. Built with purpose, not templates.
+    </div>
+</footer>
+
+</body>
+</html>
